@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zeus</title>
+<link rel="icon" type="image/png" href="/static/favicon.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #f0f0f0;
+    }
+
+    .navbar-container {
+      width: 100%;
+      height: 70px;
+      background: rgba(0, 119, 255, 0.1); 
+      display: flex;
+      align-items: center;
+      /* position: fixed; */
+    }
+
+    .nav-items {
+      width: 100%;
+      height: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .nav-items a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 15px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      background-color: #0051aa;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .nav-items a:hover {
+      background-color: #003d80;
+      transform: scale(1.05);
+    }
+    .content-container{
+      display: flex;
+      justify-content: space-evenly;
+      width: 100%;
+      height: 350px;
+      margin-top:40px;
+    }
+    .left-container{
+      width: 550px;
+      height: 350px;
+      border-radius: 20px;
+      background-image: url('business_erp.jpg');   
+      background-size: cover; 
+          }
+    .left-container .image{
+       width: 550px;
+      height: 350px;
+      border-radius:20px;
+      background-repeat:no-repeat
+
+    }
+    .right-container{
+      width: 550px;
+      height: 350px;
+      background-color: #d3d7db;
+      border-radius: 20px;
+    }
+    .right-container p{
+      font-size: 35px;
+      font-weight: bold;
+      padding: 0px 0px 0px 20px;
+      line-height: 70px;
+    }
+    .right-container span{
+      color:rgb(211, 19, 19);
+      font-size: 45px;
+    }
+    .mid-container{
+      margin-top:10px;
+      height: 200px;
+      width: 100%;
+      background-color:rgb(235, 247, 247);
+      display: flex;
+      justify-content: space-around;
+      align-items:center;
+    }
+    .icon-container{
+      height: 140px;
+      width: 140px;
+      text-align: center;
+      background-color:rgb(138, 145, 145);
+      border-radius:20px;
+      transition: 1.2s;  
+      }
+    
+    .icon-container:hover{
+      transform: scale(1.1);
+      opacity: 0.9;
+    }
+    .heading-container p {
+      font-size: 30px;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-weight: bold;
+      padding-left: 20px;
+      text-align: center;
+      color:tomato
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar-container">
+    <div class="nav-items">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+      <a href="#">Login</a>
+    </div>
+  </div>
+
+  <div class="content-container">
+    <div class="left-container">
+<!-- <img src="./business_erp.jpg" class="image" alt="ERP Business"> -->
+    </div>
+    <div class="right-container">
+      <p>To Develop the Business With Simple Ways <br><span>Use Zeus</span> </p>
+    </div>
+  </div>
+  <div class="heading-container"><p>Basic ERP Apps</p></div>
+  <div class="mid-container">
+    <div class="icon-container">
+      <img src="inventory.png" height="140px" width="140px">
+      <br> <h3>Inventory</h3>
+    </div>
+     <div class="icon-container">
+            <img src="sale.png" height="140px" width="140px">
+             <br> <h3>Sales</h3>
+    </div>
+     <div class="icon-container">
+       <img src="purchase.jpg" height="140px" width="140px">
+             <br> <h3>Purchasing</h3>
+    </div>
+     <div class="icon-container">
+       <img src="accounting.jpg" height="140px" width="140px">
+             <br> <h3>Accounting </h3>
+    </div>
+     <div class="icon-container">
+<img src="hrm-human-resource-management.png" height="140px" width="140px">
+             <br> <h3>HR Employee</h3>
+    </div>
+    </div>
+
+</body>
+</html>
