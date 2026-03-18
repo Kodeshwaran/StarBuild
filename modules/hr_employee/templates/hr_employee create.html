@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StarBuild</title>
+<link rel="icon" type="image/jpg" href="/hr_employee/static/img/zeus.png">
+<link rel="stylesheet" href="/hr_employee/static/css/hr_employee_create.css?v=2">
+<style>
+ 
+</style>
+</head>
+<body>
+  <div class="navbar-container">
+     <div class="nav-container-left">
+     <div class="nav-container-left-inner1">
+     <img src="/hr_employee/static/img/profile.jpg" alt="Profile Image" class="profile-img">
+    </div>  
+    <div class="nav-container-left-inner2">
+      <p>{{username}}</p>
+    </div>
+     </div>
+      <div class="nav-container-middle">
+        <div><a href="/hr_employee"><h3>HR Employee dashboard</h3></a></div>
+        </div>
+     <div class="nav-container-right">
+     <div class="nav-container-right-inner1">
+    </div>
+      <div class="nav-container-right-inner2" onclick="myFunction(this)">
+        
+        <div class="bar1"></div>
+      <div class="bar2"></div>
+      <div class="bar3"></div>  
+    </div>
+     </div>
+  </div>
+  <div>
+    <div class="form-name">
+  <h2>Employee Information Form</h2>
+</div></div>
+<form>    
+  <button type="submit">Submit</button>
+   <div class="form-container">
+    <div>
+      <h3>1. Personal Details</h3>
+      <div class="form-group"><label>Full Name</label><input type="text" name="full_name"></div>
+      <div class="form-group"><label>Date of Birth</label><input type="date" name="dob"></div>
+      <div class="form-group"><label>Gender</label>
+        <select name="gender"><option>Male</option><option>Female</option><option>Other</option></select>
+      </div>
+      <div class="form-group"><label>Nationality</label><input type="text" name="nationality"></div>
+      <div class="form-group"><label>Mobile Phone</label><input type="text" name="mobile_phone"></div>
+      <div class="form-group"><label>Home Phone</label><input type="text" name="home_phone"></div>
+      <div class="form-group"><label>Email</label><input type="email" name="email"></div>
+      <div class="form-group"><label>Permanent Address</label><input type="text" name="address"></div>
+      <div class="form-group"><label>Residential Address</label><input type="text" name="address"></div>
+      <div class="form-group"><label>Emergency Contact Name</label><input type="text" name="emergency_name"></div>
+      <div class="form-group"><label>Emergency Contact Relation</label><input type="text" name="emergency_relation"></div>
+      <div class="form-group"><label>Emergency Phone</label><input type="text" name="emergency_phone"></div>
+      <div class="form-group"><label>Aadhaar Card NO</label><input type="text" name="aadhaar"></div>
+      <div class="form-group"><label>Passport Number</label><input type="text" name="passport"></div>
+      <div class="form-group"><label>Employee ID</label><input type="text" name="employee_id"></div>
+      <div class="form-group"><label>Photograph</label><input type="file" name="photo"></div>
+       <h3>2. Professional Details</h3>
+      <div class="form-group"><label>Job Title</label><input type="text" name="job_title"></div>
+      <div class="form-group"><label>Department</label><input type="text" name="department"></div>
+      <div class="form-group"><label>Employee Code</label><input type="text" name="emp_code"></div>
+      <div class="form-group"><label>Date of Joining</label><input type="date" name="joining_date"></div>
+      <div class="form-group"><label>Manager</label><input type="text" name="manager"></div>
+    </div>
+    <div>
+       <h3>3. Administrative Details</h3>
+      <div class="form-group"><label>Work Location</label><input type="text" name="work_location"></div>
+      <div class="form-group"><label>Work Shift</label><input type="text" name="work_shift"></div>
+      <div class="form-group"><label>Job Type</label>
+        <select name="job_type">
+          <option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Skills</label><input type="text" name="skills"></div>
+      <div class="form-group"><label>Previous Experience</label><input type="text" name="experience"></div>
+      <div class="form-group"><label>Bank Account No.</label><input type="text" name="bank_account"></div>
+      <div class="form-group"><label>PAN Number</label><input type="text" name="pan_number"></div>
+      <div class="form-group"><label>Basic Salary</label><input type="number" name="basic_salary"></div>
+      <div class="form-group"><label>Allowances</label><input type="number" name="allowances"></div>
+      <div class="form-group"><label>Deductions</label><input type="number" name="deductions"></div>
+      <div class="form-group"><label>Insurance Info</label><input type="text" name="insurance_info"></div>
+      <div class="form-group"><label>Training Records</label><input type="text" name="training"></div>
+      <div class="form-group"><label>Certifications</label><input type="text" name="certifications"></div>
+      <div class="form-group"><label>Performance Reviews</label><input type="text" name="performance"></div>
+      <div class="form-group"><label>Leave Records</label><input type="text" name="leave_records"></div>
+      <!-- <br> -->
+      <!-- <h3>4. Health & Safety</h3>
+      <div class="form-group"><label>Medical History</label><input type="text" name="medical_history"></div>
+      <div class="form-group"><label>Fitness Certificate</label><input type="text" name="fitness_cert"></div>
+      <div class="form-group"><label>Safety Training</label><input type="text" name="safety_training"></div>
+      <div class="form-group"><label>Health Insurance</label><input type="text" name="health_insurance"></div> -->
+      </div>
+
+    <!-- <h3>5. Other Details</h3>
+    <div>
+      <div class="form-group"><label>Vehicle Details</label><input type="text" name="vehicle_details"></div>
+      <div class="form-group"><label>Confidentiality Agreement</label><input type="text" name="confidentiality"></div>
+      <div class="form-group"><label>Background Verification</label><input type="text" name="background_check"></div>
+      <div class="form-group"><label>Social Media Profile</label><input type="text" name="social_media"></div> -->
+    </div>
+
+  </div>
+</form>
+  </body>
+  </html>
+  <!--   background-color:#ada0a0;
+ -->

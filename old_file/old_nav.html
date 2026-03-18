@@ -1,0 +1,163 @@
+<div class="navbar-top">
+  <div class="navbar">
+    <div class="nav-profile">
+      <img src="/base/static/img/profile.jpeg" alt="Profile Image" class="profile-img">
+    </div>
+
+    <div class="nav-username">
+      {{ username }}
+    </div>
+
+    <div class="nav-home">
+      <a href="/dashboard">
+        <img src="/base/static/img/home_icon.png" alt="Home">
+      </a>
+    </div>
+
+    <div class="nav-center">
+      <div class="nav-menu">
+        {{ menu | safe }}
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="page-title">
+        <span>{{ page_title | default("Dashboard") }}</span>
+      </div>
+
+      <div class="hamburger" onclick="sideNav()">
+        <div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+/* === TOP WRAPPER === */
+.navbar-top {
+  position: fixed;       /* pins the entire top bar */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1200;         /* stays above other elements */
+  background: #acbac7;   /* background matches inner navbar */
+}
+
+/* === INNER NAVBAR === */
+.navbar {
+  width: 100%;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  user-select: none;
+}
+
+/* LEFT SIDE */
+.nav-profile {
+  width: 2%;
+  height: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-img {
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav-username,
+.nav-home {
+  width: 3%;
+  height: 33px;
+  font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-home img {
+  height: 16px;
+  width: 16px;
+}
+
+/* CENTER MENU */
+.nav-center {
+  width: 72%;
+  height: 33px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu {
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  width: 20%;
+  height: 33px;
+  display: flex;
+}
+
+.page-title {
+  width: 96%;
+  height: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page-title span {
+  font-size: 16px;
+  font-weight: bold;
+  color: wheat;
+  padding: 0.2rem 0.4rem;
+  background-color: #0056b3;
+  border-radius: 4px;
+}
+
+/* HAMBURGER */
+.hamburger {
+  width: 13%;
+  height: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.hamburger .bar {
+  width: 25px;
+  height: 5px;
+  background-color: #000;
+  border-radius: 1px;
+}
+
+.hamburger:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+}

@@ -1,0 +1,22 @@
+body {
+            /* background: #f4f4f4; */
+            margin: 0;
+            padding: 0;
+                    background-color:rgb(195, 221, 221);
+
+        }
+       .top-container{
+        width: 100%;
+        height: 80px;
+        border-bottom: 1px solid rgb(145, 142, 142);
+        display: flex;
+        justify-content: space-around;   
+    }
+       .top-container>div{
+        width: 200px;
+        height: 80px;
+        background-color:azure;
+       }
+      main{
+        background-color:aqua;
+      }

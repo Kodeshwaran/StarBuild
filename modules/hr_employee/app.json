@@ -1,0 +1,5 @@
+{
+  "name": "Employee",
+  "route": "/hr_employee",
+  "icon": "/hr_employee/static/img/employee.jpg"
+}

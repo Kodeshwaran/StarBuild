@@ -1,0 +1,4 @@
+HOST = "0.0.0.0"
+PORT = 8000
+
+MODULE_PATHS = ["D:\BAKUP+FOLDER\Pc_WEB_PROJEct\StarBuild"]

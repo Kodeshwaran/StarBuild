@@ -1,0 +1,92 @@
+
+ .form-container {
+    width: 97vw;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+.section {
+   width:48%;  /* ~50% width */
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 4px;
+    /* background: #fff; */
+
+
+}
+
+.main {
+    
+     display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* Section / sheet container */
+sheet, .sheet {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #f5f5f5;
+}
+
+/* Group / cluster */
+group, .group {
+    margin-bottom: 15px;
+}
+
+field, inputfield, .form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+field label, .form-group label {
+    width: 25%;   
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+field input, field select, .form-control {
+    width: 70%;   /* Input width */
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Horizontal separator */
+hr, separator {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+
+/* Buttons */
+.btn-primary, .btn-green {
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #007bff;
+}
+
+.btn-primary:hover, .btn-green:hover {
+    background-color: #0069d9;
+}
+
+/* Empty page message */
+.empty-page {
+    padding: 20px;
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}

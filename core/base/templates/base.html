@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StarBuild</title>
+    <link rel="icon" type="image/jpg" href="/base/static/img/truck.png">
+
+    <link rel="stylesheet" href="/base/static/css/base.css?v=2">
+    {% block css %}{% endblock %}
+</head>
+<body class="{{ body_class }}">
+
+<div class="navbar-top">
+  <div class="navbar">
+    <div class="nav-profile">
+      <img src="/base/static/img/profile.jpeg" alt="Profile Image" class="profile-img">
+    </div>
+
+    <div class="nav-username">
+      {{ username }}
+    </div>
+    <div class="nav-center">
+      <div class="nav-menu">
+        {{ menu | safe }}
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="page-title">
+        <span>{{ page_title | default("Dashboard") }}</span>
+      </div>
+
+      <div class="hamburger" onclick="sideNav()">
+       
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="sidebar-container">
+  <div class="sidebar-toggle">
+    <div class="sidebar-toggle-home">
+      <a href="/dashboard"><img src="/base/static/img/home_.png" alt="Home"></a>
+    </div>
+    <div class="sidebar-toggle-apps" onclick="toggleSidebar()">
+      <img src="/base/static/img/application.png" alt="Apps">
+    </div>
+  </div>
+
+  <div class="sidebar" id="appSidebar">
+    <div class="sidebar-user">
+      <div class="sidebar-user-image">
+        <img src="/base/static/img/profile.jpeg" alt="Profile Image" class="profile-img">
+      </div>
+      <div class="sidebar-user-name">
+        {{ username }}
+      </div>
+    </div>
+
+    <div class="sidebar-apps" id="sidebarApps">
+      {{ modules_html | safe }}
+    </div>
+  </div>
+</div>
+
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<script src="/base/static/js/script.js"></script>
+{% block js %}{% endblock %}
+</body>
+</html>

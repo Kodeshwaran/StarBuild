@@ -1,32 +1,28 @@
-import http.server
-import socketserver
-from urllib.parse import urlparse
 import os
-import configuration
+import socketserver
+import path_configuration.configuration as configuration
+from built_in.handler import MyHandler, load_app_routes
+from db_connect.db import db_conn 
+from modules.hr_employee.models.hr_employee import Employee
+from built_in.logger import logger
 
+# Employee.create_table()  # creates the "employee" table if it doesn't exist
 
-class MyHandler(http.server.SimpleHTTPRequestHandler):
-    def do_GET(self):
-        path = urlparse(self.path).path
-        if path == "/":
-            self.path = "/views/templates/main.html"
-        else :
-             self.path = "/views/templates/handler.html"
-        return super().do_GET()      
+# --- Load all routes at startup (core + modules) ---
+load_app_routes(core_only=False)  # load everything automatically
 
-    def end_headers(self):
-        self.send_header("Cache-Control","no-store ,no-cache , must-revalidate")
-        self.send_header("Pragma","no-cache")
-        return super().end_headers()
+socketserver.TCPServer.allow_reuse_address = True
 
 if __name__ == "__main__":
-    os.chdir(os.path.dirname(os.path.abspath(__file__)))
-    socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer((configuration.HOST,configuration.PORT),MyHandler) as s:
+    with socketserver.TCPServer((configuration.HOST, configuration.PORT), MyHandler) as server:
         try:
-            print(f"Server Is running at {configuration.HOST} : {configuration.PORT}")
-            s.serve_forever()
+            logger.info(f"server a running at {configuration.HOST}:{configuration.PORT}")
+            server.serve_forever()
         except KeyboardInterrupt:
-            print("To Close the Server Ctrl + C")
+            logger.warning(f" Server stopped by user")
         finally:
-            s.server_close()
+            server.server_close()
+            if db_conn:           
+                db_conn.close()
+                logger.warning(f"DB connection closed")
+

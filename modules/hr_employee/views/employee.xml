@@ -1,0 +1,27 @@
+<form>
+    <main>
+        <section string="Basic Info">
+            <field name="full_name"/>
+            <input name="dob"/>
+        </section>
+            <section string="Contact Info">
+                <input name="email"/>
+                <input name="mobile_phone"/>
+                <input name="mobile_phone"/>
+                <input name="mobile_phone"/>
+            </section>
+    </main>
+    <separator/>
+<main>
+        <section string="Basic Info">
+            <field name="full_name"/>
+            <input name="dob"/>
+        </section>
+            <section string="Contact Info">
+                <input name="email"/>
+                <input name="mobile_phone"/>
+                <input name="mobile_phone"/>
+                <input name="mobile_phone"/>
+            </section>
+    </main>
+</form>
